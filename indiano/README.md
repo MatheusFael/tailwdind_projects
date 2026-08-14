@@ -1,0 +1,67 @@
+# Indiano
+
+Projeto de cardápio digital feito em React com Tailwind CSS.
+
+## Descrição
+
+Este projeto é uma aplicação web responsiva para exibir um cardápio de comidas, com filtros por categoria e preço, menu lateral, barra de busca e destaques visuais. Utiliza React para a interface e Tailwind CSS para estilização rápida e moderna.
+
+## Funcionalidades
+
+- Listagem de comidas com filtro por categoria e preço
+- Menu lateral responsivo com animação
+- Barra de busca
+- Destaques de categorias e itens populares
+- Layout responsivo para desktop e mobile
+- Ícones interativos com [react-icons](https://react-icons.github.io/react-icons/)
+
+## Tecnologias
+
+- [React](https://react.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [React Icons](https://react-icons.github.io/react-icons/)
+- [Vite](https://vitejs.dev/) ou Create React App
+
+## Instalação
+
+1. Clone o repositório:
+   ```sh
+   git clone https://github.com/seu-usuario/indiano.git
+   cd indiano
+   ```
+
+2. Instale as dependências:
+   ```sh
+   npm install
+   ```
+
+3. Rode o projeto:
+   ```sh
+   npm start
+   ```
+
+4. Acesse em [http://localhost:3000](http://localhost:3000)
+
+## Estrutura de Pastas
+
+```
+src/
+  components/
+    NavBar.jsx
+    Hero.jsx
+    Food.jsx
+    Category.jsx
+  data/
+    data.js
+  index.js
+  index.css
+```
+
+## Personalização
+
+- Para adicionar novas categorias ou comidas, edite o arquivo `src/data/data.js`.
+- Para alterar estilos, modifique as classes Tailwind nos componentes.
+
+## Licença
+
+Este projeto é livre para uso educacional e
